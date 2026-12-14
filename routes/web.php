@@ -50,3 +50,7 @@ Route::middleware('auth')->group(function () {
         Route::delete('/suppliers/{id}', [SupplierController::class, 'destroy'])->name('suppliers.destroy');
     });
 });
+
+Route::get('/api/barang', function () {
+    return \App\Models\Barang::all();
+});
