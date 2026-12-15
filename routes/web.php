@@ -49,4 +49,9 @@ Route::middleware('auth')->group(function () {
         Route::put('/suppliers/{id}', [SupplierController::class, 'update'])->name('suppliers.update');
         Route::delete('/suppliers/{id}', [SupplierController::class, 'destroy'])->name('suppliers.destroy');
     });
+
+});
+
+Route::get('/api/barangs', function () {
+    return \App\Models\Barang::all();
 });
